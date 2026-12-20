@@ -62,3 +62,32 @@ I interpreted the user's needs by focusing on the problems DriverPass wanted to 
 My Approach to Software Design
 
 My approach to software design is to understand the problem first, gather requirements, identify the users and their responsibilities, and then organize the information before designing the system. I would use interviews, requirement lists, use case diagrams, activity diagrams, sequence diagrams, and class diagrams to understand both what the system needs to do and how its parts interact. I would also review the design with the client, test important scenarios, and revise the design based on feedback. In future projects, I plan to continue using these techniques because they help identify problems early, communicate ideas clearly, and keep the final system focused on the user's needs.
+
+
+
+
+CS 230 Module Eight Journal: The Gaming Room
+
+Client and Software Requirements
+
+The client for this project was The Gaming Room. They wanted to expand their existing game, Draw It or Lose It, into a web-based application that could support multiple teams and players. The software needed to work across different operating systems and allow users to participate in multiplayer games. The design also needed to make sure that game names and identifiers were unique and that only one instance of a game could exist.
+
+What I Did Particularly Well
+
+I think I did particularly well explaining the software requirements and organizing the design document. I considered the client's needs and addressed different areas of the application, including operating platforms, memory management, storage, and security. I also worked on explaining the design decisions so that the client and development team could understand how the application would work.
+
+What I Found Helpful About the Design Process
+
+Working through the design document helped me understand why planning is important before writing code. It allowed me to organize the requirements, think about how the different components would work together, and identify possible issues before development. The diagrams and written explanations also helped me understand how the application should be structured.
+
+What I Would Revise
+
+If I could revise one part of my design document, I would spend more time reviewing and improving the UML diagrams. I would make sure the diagrams clearly showed the relationships between the classes and how the different parts of the application interacted. This would make the document easier for developers to understand and follow.
+
+Interpreting and Implementing the User's Needs
+
+I interpreted the client's needs by focusing on creating a multiplayer game that could operate across different platforms. I included requirements for managing games, teams, and players while preventing duplicate game names and instances. Considering the user's needs is important because the purpose of the software is to provide a solution that meets the client's expectations. If those needs are overlooked, the finished application may not work the way the client intended.
+
+My Approach to Designing Software
+
+My approach to designing software was to start by reviewing the client's requirements and identifying the main functions the application needed. I then considered the operating systems, system architecture, security, and how the different components would work together. In future projects, I would continue using requirement analysis, UML diagrams, and object-oriented design. I would also review the design throughout development and test the application to make sure it meets the client's needs.
