@@ -91,3 +91,19 @@ I interpreted the client's needs by focusing on creating a multiplayer game that
 My Approach to Designing Software
 
 My approach to designing software was to start by reviewing the client's requirements and identifying the main functions the application needed. I then considered the operating systems, system architecture, security, and how the different components would work together. In future projects, I would continue using requirement analysis, UML diagrams, and object-oriented design. I would also review the design throughout development and test the application to make sure it meets the client's needs.
+
+
+
+CS 250 Module Eight Journal: Agile and Scrum
+
+Interpreting User Needs and Creating User Stories
+
+I interpret user needs by understanding what the customer wants the program to accomplish and identifying the problems the software should solve. User stories help because they describe a feature from the user's point of view and explain why that feature is important. During the SNHU Travel project, I created user stories for features such as personalized travel recommendations, selecting travel preferences, comparing destination prices, and setting a vacation budget. These stories helped break the project into smaller requirements that could be prioritized and tested. They also helped make sure the development team understood what the customer expected.
+
+My Approach to Developing Programs and Using Agile
+
+My approach to developing programs is to first understand the requirements, plan the work, and break the project into smaller tasks. I believe it is important to test the program throughout development instead of waiting until the end to find problems. Agile processes I would like to continue using in future projects include Sprint Planning, Daily Scrums, Product Backlog Refinement, Sprint Reviews, and Sprint Retrospectives. These practices help keep the team organized, allow changes to be addressed, and provide opportunities to improve the software. The SNHU Travel project showed me how important flexibility is when customer needs and priorities change.
+
+Being a Good Team Member in Software Development
+
+Being a good team member means communicating clearly, completing assigned responsibilities, listening to other team members, and being willing to help when problems come up. It also means speaking up when something is not going as planned instead of waiting until it affects the entire project. Throughout this course, I learned that the Product Owner, Scrum Master, Developer, and Tester all have different responsibilities, but they must work together to reach the same goal. I also learned that accepting feedback and being open to other ideas can help the entire team produce better results. Good teamwork requires accountability, respect, communication, and cooperation.
